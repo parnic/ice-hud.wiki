@@ -1,4 +1,4 @@
-* Any DogTag using `FractionalHP:Short` or `FractionalMP:Short` will no longer function (several modules defaulted to using these tags; the defaults have been updated to be compatible).
+* Any DogTag using `FractionalHP:Short` or `FractionalMP:Short` will no longer function.
   * Reasoning: HP/MP are secret values in Midnight, and Fractional tags included both Current and Max HP as a string separated by a `/`, which cannot be fed into the new Abbreviate APIs to shorten them since the string isn't just a single number.
   * The fix: build the same string via `[HP:Short] '/' [MaxHP:Short]` or similar [like this](https://github.com/parnic/ice-hud/blob/6fa91a445781c14aaf6a0d8062950049ac7dc194/modules/PlayerHealth.lua#L38). Note that several modules previously defaulted to using Fractional:Short tags, but all defaults have been updated as in the above example, so if you never customized the tags you should not be affected and will receive the fix automatically.
 * All Absorb, CC, Invuln, and custom buff/debuff modules have been disabled in Midnight.
