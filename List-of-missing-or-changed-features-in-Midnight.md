@@ -3,7 +3,7 @@
   * The fix: build the same string via `[HP:Short] '/' [MaxHP:Short]` or similar [like this](https://github.com/parnic/ice-hud/blob/6fa91a445781c14aaf6a0d8062950049ac7dc194/modules/PlayerHealth.lua#L38). Note that several modules previously defaulted to using Fractional:Short tags, but all defaults have been updated as in the above example, so if you never customized the tags you should not be affected and will receive the fix automatically.
 * All Absorb, CC, Invuln, and custom buff/debuff modules have been disabled in Midnight.
   * Reasoning: all of these modules depended on in-combat buff/debuff application events and tests which is all unknowable/secret information in Midnight.
-* Heal Prediction and Absorb indicators on the player health bar has been disabled.
+* Heal Prediction and Absorb indicators on the player health bar have been disabled.
   * Reasoning: this information is still available from the game in a reduced form, but requires a rework from the previous solutions due to all bars having to be converted into StatusBars.
   * The fix: it should be possible to re-enable these features as stacking anchored StatusBars instead of their previous implementation, but they were simply disabled in the interest of time to get a new version of IceHUD published before the 12.0 patch. There is a possibility of their return at some point when I have enough time (or someone submits a pr 🙏).
 * Low-threshold HP/MP flashing has been disabled.
