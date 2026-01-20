@@ -21,4 +21,4 @@
   * Reasoning: the information required to enable these features is now secret.
 * Bar reverse/inverse fill behaviors have been disabled.
   * Reasoning: all bars had to be converted to a different type of frame internally in order to support displaying Secret information. This type of frame has a bug in its reverse-fill behavior with non-uniform textures like IceHUD uses where the texture "slides in" from the top rather than "revealing" when inverted.
-  * The fix: this bug has been reported to Blizzard in the hopes that they fix the behavior on their end. If they do, the reverse/inverse toggles can be re-enabled, but it's entirely dependent on whether Blizzard sees the report and chooses to fix their bug.
+  * The fix: [this bug](https://github.com/parnic/wow-statusbar-reversefill) has been reported to Blizzard in the hopes that they fix the behavior on their end. If they do, the reverse/inverse toggles can be re-enabled, but it's entirely dependent on whether Blizzard sees the report and chooses to fix their bug.
