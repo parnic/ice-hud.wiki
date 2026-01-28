@@ -49,6 +49,6 @@ end
 
 local _, class = UnitClass("player")
 if class == "EVOKER" then
-    IceHUD.EssenceBar = EssenceBar:new()
+    MyIceHUDAddon_EssenceBar = EssenceBar:new()
 end
 ```
