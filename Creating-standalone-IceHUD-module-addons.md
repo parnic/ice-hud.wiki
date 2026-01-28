@@ -1,4 +1,4 @@
-It is now possible to create a standalone addon that adds modules into IceHUD. You can use the inheritance structure and all of the tools available from IceHUD to plug in your own custom modules.
+As of IceHUD v1.16.10, it is possible to create a standalone addon that adds modules into IceHUD. You can use the inheritance structure and all of the tools available from IceHUD to plug in your own custom modules.
 
 At a minimum you'll want to implement an `init()` method which will get called by the base IceElement class whenever you `:new()` your module. `init()` should call `IceHUD.IceCore:RegisterExternalModule(self)` to get your module registered with the others and ready to use. From there, override methods from your base class(es) as necessary to create the desired functionality.
 
