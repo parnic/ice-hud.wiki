@@ -22,7 +22,7 @@ Sample TOC:
 MyBar.lua
 ```
 
-Sample `MyBar.lua` that displays Evoker Essence charges in bar form:
+Sample `MyBar.lua` that displays Evoker Essence charges in bar form (for 12.0+):
 
 ```lua
 local EssenceBar = IceCore_CreateClass(IceBarElement)
