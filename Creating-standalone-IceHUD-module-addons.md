@@ -39,13 +39,7 @@ function EssenceBar.prototype:Enable(core)
 end
 
 function EssenceBar.prototype:UpdateEssence(...)
-    local percentage
-    if self:IsInConfigMode() then
-        percentage = 1
-    else
-        percentage = UnitPowerPercent("player", Enum.PowerType.Essence)
-    end
-
+    local percentage = UnitPowerPercent("player", Enum.PowerType.Essence)
     self:UpdateBar(percentage, "EssencePowerNumeric")
 end
 
