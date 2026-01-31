@@ -16,7 +16,7 @@ Sample TOC:
 ## Notes: My custom module for IceHUD
 ## Version: v1.0.0
 ## IconTexture: Interface\Icons\Spell_Frost_Frost
-## Dependencies: IceHUD, IceHUD_Options
+## Dependencies: IceHUD
 ## Group: IceHUD
 
 MyBar.lua
