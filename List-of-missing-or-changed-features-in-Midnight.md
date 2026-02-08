@@ -22,7 +22,7 @@
 ### **Stagger is back in IceHUD v1.16.16! See explanation below for previous versions.**
 
   * Reasoning: I don't main a Monk and don't have a good enough understanding of Stagger to spend the time on this specific module.
-  * The fix: Stagger values are secret in Midnight, but there may be methods of getting the same information out with some refactoring of the code. I have not yet dedicated the time required to make this work, but may be able to look into it more in the future. I would happily accept a PR!
+  * The fix: Stagger values are secret in Midnight, but there may be methods of getting the same information out with some refactoring of the code.
 
 ## The Roll the Bones module has been disabled in 12.0.
 
