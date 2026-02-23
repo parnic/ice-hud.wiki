@@ -7,7 +7,7 @@
 
 Note: Absorb modules were also disabled in the initial 12.0-compatible release of IceHUD, but were added back in v1.16.16.
 
-  * Reasoning: all of these modules depended on in-combat buff/debuff application events and tests which is all unknowable/secret information in Midnight. It may be possible to bring back a limited version of the absorb bar when I get more time to look into it.
+  * Reasoning: all of these modules depended on in-combat buff/debuff application events and tests which is all unknowable/secret information in Midnight.
 
 ## Heal Prediction and Absorb indicators on the player health bar have been disabled in 12.0.
 
