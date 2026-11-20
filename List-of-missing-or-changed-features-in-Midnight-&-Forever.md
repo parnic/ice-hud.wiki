@@ -5,11 +5,13 @@
 
 ## All CC, Invuln, and custom buff/debuff modules have been disabled in 12.0.
 
-Note: Absorb modules were also disabled in the initial 12.0-compatible release of IceHUD, but were added back in v1.16.16.
+**Note: Absorb modules were also disabled in the initial 12.0-compatible release of IceHUD, but were added back in v1.16.16.**
 
   * Reasoning: all of these modules depended on in-combat buff/debuff application events and tests which is all unknowable/secret information in Midnight.
 
 ## Heal Prediction and Absorb indicators on the player health bar have been disabled in 12.0.
+
+### **Incoming heals and absorbs on the player health bar are back in IceHUD v1.17.31! See explanation below for previous versions.**
 
   * Reasoning: this information is still available from the game in a reduced form, but requires a rework from the previous solutions due to all bars having to be converted into StatusBars.
   * The fix: it should be possible to re-enable these features as stacking anchored StatusBars instead of their previous implementation, but they were simply disabled in the interest of time to get a new version of IceHUD published before the 12.0 patch. There is a possibility of their return at some point when I have enough time (or someone submits a pr 🙏).
